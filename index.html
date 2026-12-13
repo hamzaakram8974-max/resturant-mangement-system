@@ -1,0 +1,1131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f7f3">
+    <title>The One's Restaurant | Restaurant</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- ================= PUBLIC RESTAURANT WEBSITE ================= -->
+
+<div id="public-site">
+
+    <header class="site-header">
+        <a href="#home" class="site-brand">
+            <span class="brand-symbol">TO</span>
+            <span>The One's Restaurant</span>
+        </a>
+
+        <nav class="site-nav">
+            <a href="#home">Home</a>
+            <a href="#public-menu-section">Our Menu</a>
+            <a href="#story">Our Story</a>
+            <a href="#visit">Find Us</a>
+        </nav>
+
+        <button id="admin-login-open" class="button">
+            Admin Login
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-copy">
+                <p class="eyebrow">GOOD FOOD. GOOD COMPANY.</p>
+
+                <h1>
+                    A little more<br>
+                    love on your <em>plate.</em>
+                </h1>
+
+                <p>
+                    Seasonal ingredients, honest cooking,
+                    and a table saved just for you.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#public-menu-section" class="button button-primary">
+                        Explore Menu
+                    </a>
+
+                    <a href="#visit" class="text-link">
+                        Visit Restaurant
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="hero-photo">
+                    <h3>Simple things, done beautifully.</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RESTAURANT VALUES -->
+
+        <section class="promise-strip">
+            <div>01 - Locally Sourced</div>
+            <div>02 - Fresh Food</div>
+            <div>03 - Made With Love</div>
+        </section>
+
+        <!-- PUBLIC MENU -->
+
+        <section class="public-menu section-wrap" id="public-menu-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OUR SPECIALITIES</p>
+                    <h2>Good Things On The Menu</h2>
+                </div>
+            </div>
+
+            <div class="public-menu-grid" id="public-menu">
+                <p>Loading menu...</p>
+            </div>
+
+        </section>
+
+        <!-- OUR STORY -->
+
+        <section class="story-section" id="story">
+
+            <div class="story-copy">
+                <p class="eyebrow">OUR STORY</p>
+
+                <h2>Food Tastes Better When We Share It.</h2>
+
+                <p>
+                    The One's Restaurant is built around a simple idea:
+                    fresh, seasonal cooking belongs at the center of good company.
+                    We bring familiar favorites and thoughtful ingredients together
+                    for meals worth slowing down and sharing.
+                </p>
+                <p>
+                    Whether you are meeting friends for lunch or gathering over dinner,
+                    expect warm hospitality, a relaxed dining room, and a table that
+                    always feels ready for you.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <img
+                    class="story-image"
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                    alt="Warmly lit restaurant dining room with tables ready for guests."
+                    loading="lazy"
+                    decoding="async"
+                >
+                <div class="story-card-copy">
+                    <h3>Gather Around Something Good.</h3>
+                    <p>Made with heart, every day.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- VISIT RESTAURANT -->
+
+        <section class="visit-section section-wrap" id="visit">
+
+            <div>
+                <p class="eyebrow">VISIT US</p>
+                <h2>Come As You Are.</h2>
+            </div>
+
+            <div class="visit-details">
+
+                <p>
+                    <strong>Address</strong><br>
+                    24 Garden Lane, Your City
+                </p>
+
+                <p>
+                    <strong>Opening Hours</strong><br>
+                    Monday - Sunday<br>
+                    11:00 AM - 10:00 PM
+                </p>
+
+                <a href="tel:+10000000000" class="button button-primary">
+                    Call Restaurant
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>The One's Restaurant</span>
+    <span>© 2026 All Rights Reserved</span>
+        <button id="footer-admin-open">Team Login</button>
+    </footer>
+
+</div>
+
+
+<!-- ================= ADMIN LOGIN ================= -->
+
+<section class="login-screen hidden" id="login-screen">
+
+    <button id="back-to-site" class="back-to-site">
+        ← Back To Restaurant
+    </button>
+
+    <div class="login-card">
+
+        <div class="site-brand">
+            <span class="brand-symbol">O&E</span>
+            <span>Olive & Ember</span>
+        </div>
+
+        <p class="eyebrow">TEAM WORKSPACE</p>
+
+        <h1>Welcome Back.</h1>
+
+        <p>Demo login: <strong>admin / admin123</strong>. Browser-only demo; not secure for real accounts.</p>
+
+        <form id="login-form">
+
+            <label>
+                Username
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter username"
+                    required
+                >
+            </label>
+
+            <label>
+                Password
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter password"
+                    required
+                >
+            </label>
+
+            <button type="submit" class="button button-primary">
+                Sign In
+            </button>
+
+            <p id="login-error" class="form-error"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section class="welcome-screen hidden" id="admin-welcome" role="status" aria-live="polite" aria-label="Welcome to The One's Restaurant">
+    <div class="welcome-light" aria-hidden="true"></div>
+    <div class="welcome-card">
+        <span class="welcome-mark" aria-hidden="true">✦</span>
+        <p class="welcome-eyebrow">OOP PROJECT</p>
+        <p class="welcome-site-name">THE ONE'S RESTAURANT</p>
+        <h1 class="welcome-title" aria-label="Welcome, Hamza!">
+            <span class="welcome-word" aria-hidden="true"><span style="--letter-index: 0">W</span><span style="--letter-index: 1">e</span><span style="--letter-index: 2">l</span><span style="--letter-index: 3">c</span><span style="--letter-index: 4">o</span><span style="--letter-index: 5">m</span><span style="--letter-index: 6">e</span><span style="--letter-index: 7">,</span></span>
+            <span class="welcome-word welcome-name" aria-hidden="true"><span style="--letter-index: 8">H</span><span style="--letter-index: 9">a</span><span style="--letter-index: 10">m</span><span style="--letter-index: 11">z</span><span style="--letter-index: 12">a</span><span style="--letter-index: 13">!</span></span>
+        </h1>
+        <p class="welcome-message">OOP Project starts now. Focus on your goals.</p>
+        <div class="welcome-progress" aria-hidden="true"><span></span></div>
+    </div>
+</section>
+
+<!-- ================= ADMIN PANEL ================= -->
+
+<div class="admin-app hidden" id="admin-app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="admin-sidebar">
+
+        <a href="#" class="site-brand admin-brand" id="admin-home-link">
+            <span class="brand-symbol">O&E</span>
+            <span>Olive & Ember</span>
+        </a>
+
+        <p class="sidebar-label">RESTAURANT MANAGEMENT</p>
+
+        <nav class="admin-nav" id="admin-nav">
+
+            <button class="admin-nav-link active" data-module="dashboard">
+                <span>⌂</span> Dashboard
+            </button>
+
+            <button class="admin-nav-link" data-module="menu">
+                <span>▤</span> Menu Management
+            </button>
+
+            <button class="admin-nav-link" data-module="orders">
+                <span>▣</span> Order Management
+            </button>
+
+            <button class="admin-nav-link" data-module="inventory">
+                <span>◉</span> Inventory & Stock
+            </button>
+
+            <button class="admin-nav-link" data-module="billing">
+                <span>▧</span> Billing & Payment
+            </button>
+
+            <button class="admin-nav-link" data-module="customers">
+                <span>♙</span> Customers & Tables
+            </button>
+
+            <button class="admin-nav-link" data-module="reports">
+                <span>▥</span> Admin & Reports
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            <div>
+                <strong>Restaurant Open</strong>
+                <small>Management System</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- ADMIN MAIN AREA -->
+
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+
+            <div>
+                <span>Workspace /</span>
+                <strong id="admin-page-title">Dashboard</strong>
+            </div>
+
+            <div class="admin-user">
+
+                <span id="admin-date"></span>
+
+                <span class="avatar">A</span>
+
+                <button id="logout-button" class="logout-button">
+                    Sign Out
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ALL MODULES CONTENT -->
+
+        <div class="admin-content" id="admin-content">
+
+
+            <!-- ================= DASHBOARD ================= -->
+
+            <section class="module-section" id="module-dashboard">
+
+                <div class="page-heading">
+                    <p class="eyebrow">OVERVIEW</p>
+                    <h1>Restaurant Dashboard</h1>
+                    <p>Welcome to your restaurant management system.</p>
+                </div>
+
+                <!-- DASHBOARD STATISTICS -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Sales</span>
+                        <h2 id="dashboard-sales">Rs. 0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Today's Orders</span>
+                        <h2 id="dashboard-orders">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Customers</span>
+                        <h2 id="dashboard-customers">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Available Tables</span>
+                        <h2 id="dashboard-tables">0</h2>
+                    </div>
+
+                </div>
+
+                <!-- SIX MODULE CARDS -->
+
+                <div class="section-heading">
+                    <h2>Management Modules</h2>
+                </div>
+
+                <div class="module-grid">
+
+                    <button class="module-card" data-module="menu">
+                        <span class="module-icon">🍽️</span>
+                        <h3>Menu Management</h3>
+                        <p>Add, update and manage food items.</p>
+                        <span>Open Module →</span>
+                    </button>
+
+                    <button class="module-card" data-module="orders">
+                        <span class="module-icon">🛒</span>
+                        <h3>Order Management</h3>
+                        <p>Manage customer orders and statuses.</p>
+                        <span>Open Module →</span>
+                    </button>
+
+                    <button class="module-card" data-module="inventory">
+                        <span class="module-icon">📦</span>
+                        <h3>Inventory & Stock</h3>
+                        <p>Manage ingredients and stock levels.</p>
+                        <span>Open Module →</span>
+                    </button>
+
+                    <button class="module-card" data-module="billing">
+                        <span class="module-icon">💳</span>
+                        <h3>Billing & Payment</h3>
+                        <p>Create bills and manage payments.</p>
+                        <span>Open Module →</span>
+                    </button>
+
+                    <button class="module-card" data-module="customers">
+                        <span class="module-icon">👥</span>
+                        <h3>Customers & Tables</h3>
+                        <p>Manage customers and restaurant tables.</p>
+                        <span>Open Module →</span>
+                    </button>
+
+                    <button class="module-card" data-module="reports">
+                        <span class="module-icon">📊</span>
+                        <h3>Admin & Reports</h3>
+                        <p>View reports and manage restaurant settings.</p>
+                        <span>Open Module →</span>
+                    </button>
+
+                </div>
+
+                <!-- RECENT ORDERS -->
+
+                <div class="content-card">
+
+                    <h2>Recent Orders</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Food</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="dashboard-recent-orders">
+                                <tr>
+                                    <td colspan="5">No orders available.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= 1. MENU MANAGEMENT ================= -->
+
+            <section class="module-section hidden" id="module-menu">
+
+                <div class="page-heading">
+                    <h1>Menu Management</h1>
+                    <p>Manage your restaurant food menu.</p>
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Add New Food Item</h2>
+
+                    <form id="menu-form">
+
+                        <label>
+                            Food Name
+                            <input name="foodName" required>
+                        </label>
+
+                        <label>
+                            Category
+                            <select name="category" required>
+                                <option value="">Select Category</option>
+                                <option>Breakfast</option>
+                                <option>Fast Food</option>
+                                <option>Pizza</option>
+                                <option>Burger</option>
+                                <option>Rice</option>
+                                <option>Drinks</option>
+                                <option>Desserts</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Price (Rs.)
+                            <input name="price" type="number" min="1" required>
+                        </label>
+
+                        <label>
+                            Description
+                            <textarea name="description"></textarea>
+                        </label>
+
+                        <label>
+                            Food Image URL
+                            <input name="image" type="url">
+                        </label>
+
+                        <label>
+                            Availability
+                            <select name="availability">
+                                <option value="Available">Available</option>
+                                <option value="Unavailable">Unavailable</option>
+                            </select>
+                        </label>
+
+                        <button type="submit" class="button button-primary">
+                            Add Food Item
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="content-card">
+                    <h2>Food Menu List</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Food</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Availability</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="menu-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- ================= 2. ORDER MANAGEMENT ================= -->
+
+            <section class="module-section hidden" id="module-orders">
+
+                <div class="page-heading">
+                    <h1>Order Management</h1>
+                    <p>View and manage all restaurant orders.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span>Total Orders</span>
+                        <h2 id="total-orders">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Pending</span>
+                        <h2 id="pending-orders">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Preparing</span>
+                        <h2 id="preparing-orders">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Completed</span>
+                        <h2 id="completed-orders">0</h2>
+                    </div>
+                </div>
+
+                <div class="content-card">
+
+                    <h2>All Orders</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Phone</th>
+                                    <th>Food</th>
+                                    <th>Quantity</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="orders-table-body"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= 3. INVENTORY MANAGEMENT ================= -->
+
+            <section class="module-section hidden" id="module-inventory">
+
+                <div class="page-heading">
+                    <h1>Inventory & Stock</h1>
+                    <p>Manage restaurant ingredients and stock.</p>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Products</span>
+                        <h2 id="inventory-total">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Low Stock</span>
+                        <h2 id="inventory-low">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Out Of Stock</span>
+                        <h2 id="inventory-out">0</h2>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Add Inventory Item</h2>
+
+                    <form id="inventory-form">
+
+                        <label>
+                            Item Name
+                            <input name="itemName" required>
+                        </label>
+
+                        <label>
+                            Category
+                            <select name="category" required>
+                                <option>Vegetables</option>
+                                <option>Meat</option>
+                                <option>Dairy</option>
+                                <option>Drinks</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Quantity
+                            <input name="quantity" type="number" min="0" required>
+                        </label>
+
+                        <label>
+                            Unit
+                            <select name="unit">
+                                <option>Kg</option>
+                                <option>Gram</option>
+                                <option>Liter</option>
+                                <option>Piece</option>
+                                <option>Packet</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Minimum Stock Alert
+                            <input name="minStock" type="number" min="0" value="5">
+                        </label>
+
+                        <label>
+                            Purchase Price
+                            <input name="purchasePrice" type="number" min="0">
+                        </label>
+
+                        <button class="button button-primary" type="submit">
+                            Add Inventory
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Stock Records</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Item</th>
+                                    <th>Category</th>
+                                    <th>Quantity</th>
+                                    <th>Unit</th>
+                                    <th>Minimum Stock</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="inventory-table-body"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= 4. BILLING MANAGEMENT ================= -->
+
+            <section class="module-section hidden" id="module-billing">
+
+                <div class="page-heading">
+                    <h1>Billing & Payment</h1>
+                    <p>Create customer bills and manage payments.</p>
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Create New Bill</h2>
+
+                    <form id="billing-form">
+
+                        <label>
+                            Customer Name
+                            <input name="customerName" required>
+                        </label>
+
+                        <label>
+                            Select Order
+                            <select name="orderId" id="billing-order-select">
+                                <option value="">Select Order</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Subtotal
+                            <input name="subtotal" type="number" min="0" required>
+                        </label>
+
+                        <label>
+                            Discount
+                            <input name="discount" type="number" min="0" value="0">
+                        </label>
+
+                        <label>
+                            Tax
+                            <input name="tax" type="number" min="0" value="0">
+                        </label>
+
+                        <label>
+                            Payment Method
+                            <select name="paymentMethod">
+                                <option>Cash</option>
+                                <option>Card</option>
+                                <option>Online Transfer</option>
+                            </select>
+                        </label>
+
+                        <button class="button button-primary" type="submit">
+                            Generate Bill
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Billing Records</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Bill ID</th>
+                                    <th>Customer</th>
+                                    <th>Subtotal</th>
+                                    <th>Discount</th>
+                                    <th>Tax</th>
+                                    <th>Total</th>
+                                    <th>Payment</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="billing-table-body"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= 5. CUSTOMERS & TABLES ================= -->
+
+            <section class="module-section hidden" id="module-customers">
+
+                <div class="page-heading">
+                    <h1>Customers & Tables</h1>
+                    <p>Manage customer information and restaurant tables.</p>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Customers</span>
+                        <h2 id="total-customers">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Tables</span>
+                        <h2 id="total-tables">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Occupied Tables</span>
+                        <h2 id="occupied-tables">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Available Tables</span>
+                        <h2 id="available-tables">0</h2>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Add Customer</h2>
+
+                    <form id="customer-form">
+
+                        <label>
+                            Customer Name
+                            <input name="customerName" required>
+                        </label>
+
+                        <label>
+                            Phone Number
+                            <input name="phone" required>
+                        </label>
+
+                        <label>
+                            Email
+                            <input name="email" type="email">
+                        </label>
+
+                        <label>
+                            Address
+                            <textarea name="address"></textarea>
+                        </label>
+
+                        <button class="button button-primary" type="submit">
+                            Add Customer
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Customer Records</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Phone</th>
+                                    <th>Email</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="customers-table-body"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Restaurant Table Management</h2>
+
+                    <form id="table-form">
+
+                        <label>
+                            Table Number
+                            <input name="tableNumber" type="number" min="1" required>
+                        </label>
+
+                        <label>
+                            Seating Capacity
+                            <input name="capacity" type="number" min="1" required>
+                        </label>
+
+                        <label>
+                            Table Status
+                            <select name="status">
+                                <option>Available</option>
+                                <option>Occupied</option>
+                                <option>Reserved</option>
+                            </select>
+                        </label>
+
+                        <button type="submit" class="button button-primary">
+                            Add Table
+                        </button>
+
+                    </form>
+
+                    <div id="restaurant-tables"></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= 6. ADMIN & REPORTS ================= -->
+
+            <section class="module-section hidden" id="module-reports">
+
+                <div class="page-heading">
+                    <h1>Admin & Reports</h1>
+                    <p>Restaurant performance and system management.</p>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Revenue</span>
+                        <h2 id="report-revenue">Rs. 0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Expenses</span>
+                        <h2 id="report-expenses">Rs. 0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Net Profit</span>
+                        <h2 id="report-profit">Rs. 0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Bills</span>
+                        <h2 id="report-bills">0</h2>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Restaurant Reports</h2>
+
+                    <label>
+                        Report Period
+                        <select id="report-period">
+                            <option value="daily">Daily</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="monthly">Monthly</option>
+                            <option value="yearly">Yearly</option>
+                        </select>
+                    </label>
+
+                    <button id="generate-report" class="button button-primary">
+                        Generate Report
+                    </button>
+
+                    <div id="report-results"></div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Expense Management</h2>
+
+                    <form id="expense-form">
+
+                        <label>
+                            Expense Name
+                            <input name="expenseName" required>
+                        </label>
+
+                        <label>
+                            Expense Category
+                            <select name="category">
+                                <option>Food Purchase</option>
+                                <option>Salary</option>
+                                <option>Electricity</option>
+                                <option>Rent</option>
+                                <option>Maintenance</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Amount (Rs.)
+                            <input name="amount" type="number" min="1" required>
+                        </label>
+
+                        <button type="submit" class="button button-primary">
+                            Add Expense
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Expense Records</h2>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Expense</th>
+                                    <th>Category</th>
+                                    <th>Amount</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="expense-table-body"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Admin Settings</h2>
+
+                    <form id="admin-settings-form">
+
+                        <label>
+                            Restaurant Name
+                            <input name="restaurantName" value="Olive & Ember">
+                        </label>
+
+                        <label>
+                            Restaurant Phone
+                            <input name="phone">
+                        </label>
+
+                        <label>
+                            Restaurant Address
+                            <textarea name="address"></textarea>
+                        </label>
+
+                        <button type="submit" class="button button-primary">
+                            Save Settings
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer class="admin-footer">
+            Olive & Ember | Restaurant Management System
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- ================= PUBLIC ORDER DIALOG ================= -->
+
+<dialog id="order-dialog" class="order-dialog">
+
+    <form id="public-order-form" class="dialog-card">
+
+        <button type="button" id="close-order-dialog" class="dialog-close">
+            ×
+        </button>
+
+        <h2>Place Your Order</h2>
+
+        <label>
+            Your Name
+            <input name="customerName" maxlength="80" required>
+        </label>
+
+        <label>
+            Phone Number
+            <input name="phone" maxlength="30" required>
+        </label>
+
+        <label>
+            Select Food
+            <select name="foodId" id="public-food-select" required>
+                <option value="">Select Food</option>
+            </select>
+        </label>
+
+        <label>
+            Quantity
+            <input name="quantity" type="number" min="1" value="1" required>
+        </label>
+
+        <p id="order-error" class="form-error"></p>
+
+        <button type="submit" class="button button-primary">
+            Confirm Order
+        </button>
+
+    </form>
+
+</dialog>
+
+
+</body>
+</html>
